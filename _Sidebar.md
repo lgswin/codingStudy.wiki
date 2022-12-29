@@ -1,6 +1,6 @@
 # python
-[basic grammar](https://github.com/lgswin/codingStudy/wiki/1.-python-basic)<br>
-[Gui by tkinter]()
+* [basic grammar](https://github.com/lgswin/codingStudy/wiki/1.-python-basic)<br>
+* [Gui by tkinter]()
 
 
 <h1> second </h>

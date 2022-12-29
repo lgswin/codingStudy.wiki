@@ -1,1 +1,1 @@
-Welcome to the codingStudy wiki!
+Welcome to the codingStudy page

@@ -1,8 +1,6 @@
-<h1> python </h>
-   <ul>
-     <li>[basic grammar](https://github.com/lgswin/codingStudy/wiki/1.-python-basic)</li>
-     <li>[Gui by tkinter]</li>
-   </ul>
+## python
+[basic grammar](https://github.com/lgswin/codingStudy/wiki/1.-python-basic)
+[Gui by tkinter]()
 
 
 <h1> second </h>

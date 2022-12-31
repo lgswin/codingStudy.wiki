@@ -23,5 +23,53 @@ label1 = Label(root, text="안녕하세요") # Label('')
 label1.pack()
 ```
 
+# 이미지랑 단어 랜덤 프로젝트
+
+
+```
+from tkinter import * # Import the required libraries
+from PIL import Image, ImageTk
+import random
+
+win=Tk() # root가 아니라 win입니다
+win.geometry("700x350") # Set the size of the tkinter window
+
+images = ["gui_project2/icon1.png", "gui_project2/icon2.png", "gui_project2/icon3.png"] # images
+
+x = random.randrange(0,3) # randomnumber
+image=Image.open(images[x]) # Load the image
+img=image.resize((200, 200))# Resize the image in the given (width, height)
+
+my_img=ImageTk.PhotoImage(img) # Conver the image in TkImage
+label=Label(win, image=my_img) # Display the image with label
+label.pack()
+
+def change(): # func change
+    y = random.randrange(0,3) # randomnumber
+    image2=Image.open(images[y]) # load image2
+    img2=image2.resize((200, 200)) # resize image2
+
+    global my_img2 # my_img2 = global
+    my_img2=ImageTk.PhotoImage(img2) # In PIL(ImageTk(뭔지모름)) make img2 
+    label.config(image=my_img2) # change the label
+
+btn = Button(win, text="클릭", command=change) # button: do func change
+btn.pack()
+
+words = ["accolade (noun)", "circumvent (verb)", "dearth (noun)", "jargon (noun)", "labor (noun)", "ludicrous (adjective)", "malice (noun)", "mettle (noun)"] # 단어정하기
+z = random.randrange(0,len(words)) # z = (0부터 단어길이)가 랜덤 범위임
+
+label2=Label(win, text=words[z]) # words리스트에 z번째의 단어 텍스트로 보여주기
+label2.pack()
+
+def word_change():
+    c = random.randrange(0,len(words)) # c =  ''
+    label2.config(text=words[c]) # label2의 텍스트를 c로 바꾸기
+
+btn = Button(win, text="클릭", command=word_change) # 버튼을 누르면 word_change함수를 실행함
+btn.pack() # 버튼패킹
+
+win.mainloop()
+```
 
 

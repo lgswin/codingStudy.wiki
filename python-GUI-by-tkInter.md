@@ -13,7 +13,7 @@ root.mainloop()
 ```
 # 버튼만들기
 ```
-btn = Button(root, text="클릭", command=change) # 어디에넣을지(root = 창전체), 텍스트정하기, change() 실행하기
+btn = Button(root, text="클릭", command=change) # Button(어디에넣을지(root = 창전체), 텍스트정하기, change() 실행하기)
 btn.pack() # 버튼 팩하기
 ```
 

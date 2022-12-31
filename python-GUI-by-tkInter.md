@@ -1,4 +1,4 @@
-#Gui 기본틀
+# Gui 기본틀
 
 ```
 from tkinter import * 

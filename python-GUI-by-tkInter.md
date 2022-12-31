@@ -17,5 +17,11 @@ btn = Button(root, text="클릭", command=change) # Button(어디에넣을지(ro
 btn.pack() # 버튼 팩하기
 ```
 
+# 레이블
+```
+label1 = Label(root, text="안녕하세요") # Label('')
+label1.pack()
+```
+
 
 

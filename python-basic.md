@@ -1,5 +1,5 @@
 ## the usage of function :
-Make a function for a calculator. it has to have functions to do +, -, *, /.
+Make a function for a calculator. it has to have functions to do +, -, *, /.<br>
 you can remind what we did in last Saturday's class.
 
 ```

@@ -42,9 +42,9 @@ git branch -u origin/main main
 git remote set-head origin -a
 ```
 
-이래도 여전히 에러가 난다면
+### 이래도 여전히 에러가 난다면
 $ git pull origin main
 $ git push origin main
 
-이래도 여전히 에러가 난다면
+### 이래도 여전히 에러가 난다면
 $ git push origin +main

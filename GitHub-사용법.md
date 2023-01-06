@@ -23,7 +23,7 @@ https://git-scm.com/
 ### 8. git push origin main
 -> 지금까지 작업된 내용을 remote(서버)에 업로드(push)
 
-##여기까지에 아래와같은 에러가 난다면
+## 여기까지에 아래와같은 에러가 난다면
 ```
 $ git push origin main
 To https://github.com/lgswin/codingStudy.git
@@ -34,7 +34,7 @@ hint: its remote counterpart. Integrate the remote changes (e.g.
 hint: 'git pull ...') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
-본인의 local branch가 master로 되어 있을수 있음.
+### 본인의 local branch가 master로 되어 있을수 있음.
 ```
 git branch -m master main
 git fetch origin

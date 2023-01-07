@@ -43,7 +43,7 @@ git remote set-head origin -a
 ```
 
 ### 이래도 여전히 에러가 난다면
-$ git pull origin main
+$ git pull origin main<br>
 $ git push origin main
 
 ### 이래도 여전히 에러가 난다면

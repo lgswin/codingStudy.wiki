@@ -74,6 +74,7 @@ win.mainloop()
 
 # 텍스트 쓰기
 
+```
 txt = Text(root, width = 30, height = 5) # Text(텍스트를 어디에 넣을지, 가로길이, 세로길이) 크기는 마음대로 조정하세요
 txt.pack() 
 

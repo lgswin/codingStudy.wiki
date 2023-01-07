@@ -1,5 +1,5 @@
 ### 1. git 설치
-https://git-scm.com/
+https://git-scm.com/ <br>
 -> 자신의 OS에 맞게 설치하면됨
 
 ### 2. git init 

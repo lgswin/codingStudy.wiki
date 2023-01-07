@@ -72,4 +72,16 @@ btn.pack() # 버튼패킹
 win.mainloop()
 ```
 
+# 텍스트 쓰기
 
+txt = Text(root, width = 30, height = 5) # Text(텍스트를 어디에 넣을지, 가로길이, 세로길이) 크기는 마음대로 조정하세요
+txt.pack() 
+
+txt.insert(END, "글자를 입력하세요") #텍스트안에 글자쓰기 (END, 뭐라고 쓸지) END는 끝까지라는 뜻입니다
+
+e = Entry(root, width = 30) # Entry(어디에 넣을지, 가로길이) 크기는 마음대로 조정하세요
+e.pack()
+
+e.insert(0, "한 줄만 입력해요") # 엔트리안에 글자쓰기 (0, 뭐라고 쓸지)
+
+'''

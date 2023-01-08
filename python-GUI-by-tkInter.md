@@ -1,3 +1,12 @@
+Refs)
+## 나도코딩 GUI 편
+https://www.youtube.com/watch?v=bKPIcoou9N8 <br>
+## Tkinter Course - Python Tutorial에서 그래픽 사용자 인터페이스 만들기
+https://www.youtube.com/watch?v=YXPyB4XeYLA <br>
+
+<br><br>
+
+
 # Gui 기본틀
 
 ```
